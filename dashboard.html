@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="dash-header">
+            <h2>Welcome to Dashboard</h2>
+            <p>Manage your account settings below</p>
+        </header>
+
+        <hr class="divider">
+
+        <div class="actions-wrapper">
+            <button id="logout-btn" class="btn btn-logout">
+                Sign Out
+            </button>
+
+            <div class="danger-zone">
+                <h3>Danger Zone</h3>
+                <p>Once you delete your account, there is no going back. Please be certain.</p>
+                <button id="delete-btn" class="btn btn-delete">
+                    Delete My Account
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.dashboard-container {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    width: 500px;
+    max-width: 90%;
+    text-align: center;
+}
+
+.dash-header h2 {
+    color: #333;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.dash-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 25px 0;
+}
+
+.actions-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Common Button Styles */
+.btn {
+    font-size: 14px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+/* Logout Button Specific */
+.btn-logout {
+    background-color: #512da8;
+    color: #fff;
+}
+
+.btn-logout:hover {
+    background-color: #412287;
+    transform: translateY(-2px);
+}
+
+/* Danger Zone Area */
+.danger-zone {
+    border: 1px dashed #ff4d4d;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fff5f5;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.danger-zone h3 {
+    color: #cc0000;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.danger-zone p {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 15px;
+    line-height: 16px;
+}
+
+/* Delete Button Specific */
+.btn-delete {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    background-color: #cc0000;
+    box-shadow: 0 4px 10px rgba(204, 0, 0, 0.2);
+}
